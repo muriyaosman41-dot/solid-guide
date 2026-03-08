@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Homework Helper</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>AI Homework Helper</h1>
+
+<div class="container">
+
+<textarea id="question" placeholder="Type your homework question here"></textarea>
+
+<button onclick="solve()">Get Answer</button>
+
+<div id="answer"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

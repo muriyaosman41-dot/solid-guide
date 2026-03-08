@@ -1,0 +1,17 @@
+function solve(){
+
+let question = document.getElementById("question").value
+
+let answer = "Answer explanation will appear here."
+
+if(question.includes("2+2")){
+answer = "2 + 2 = 4"
+}
+
+if(question.includes("5+5")){
+answer = "5 + 5 = 10"
+}
+
+document.getElementById("answer").innerHTML = answer
+
+}
